@@ -42,10 +42,10 @@
 |---|---|---|
 | **中华道** | [中华道文库](https://longtengchangan.github.io/zhonghuadao-papers/) · [GitHub](https://github.com/longtengchangan/zhonghuadao-papers) | 《道德经》三版、四维意识海、立心为君、明心践行、破空立我、灵魂归乡、爱与黑洞 |
 | **科技** | [共振生场旗舰页](https://longtengchangan.github.io/resonant-field-generation/) · [GitHub](https://github.com/longtengchangan/resonant-field-generation) | 相位场模型、软件验证与预注册协议；碳硅共和与四维意识海本体论 |
-| **医疗** | [医疗二分法](https://longtengchangan.github.io/zhonghuadao-papers/papers/medical-dichotomy/) · [灵魂归乡](https://longtengchangan.github.io/zhonghuadao-papers/papers/return-of-soul/) | 肉体—灵魂双维健康框架、心脑之辨、精神分析重构（均为理论假说，不构成医疗建议） |
-| **传媒** | 本页三版《道德经》 · [天狼星人](https://longtengchangan.github.io/zhonghuadao-papers/papers/sirians/) · [神圣的小白鼠](https://longtengchangan.github.io/zhonghuadao-papers/papers/white-mouse/) | 面向公众的经典阅读本、文学寓言与文明叙事；直播与短视频传播入口持续接入 |
+| **医疗** | [医疗二分法](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy) · [灵魂归乡](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/return-of-soul) | 肉体—灵魂双维健康框架、心脑之辨、精神分析重构（均为理论假说，不构成医疗建议） |
+| **传媒** | 本页三版《道德经》 · [天狼星人](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/sirians) · [神圣的小白鼠](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/white-mouse) | 面向公众的经典阅读本、文学寓言与文明叙事；直播与短视频传播入口持续接入 |
 
-**总入口**：<https://github.com/longtengchangan> · <https://longtengchangan.github.io/zhonghuadao-papers/>
+**总入口**：<https://longtengchangan.github.io/> · <https://github.com/longtengchangan> · <https://longtengchangan.github.io/zhonghuadao-papers/>
 
 ---
 
